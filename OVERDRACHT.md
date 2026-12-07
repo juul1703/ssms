@@ -1,7 +1,7 @@
 # SSMS-leeromgeving — overdracht
 
 Alles wat een nieuwe chat moet weten om hieraan verder te bouwen.
-Stand: 7 december 2026, service worker **v203**.
+Stand: 7 december 2026, service worker **v204**.
 
 > **Nieuwe chat begint hier.** De repo in deze zip is compleet en draait zoals
 > hij is. Lees eerst **sectie 0 (standaard voor nieuwe lessen)**, dan hoofdstuk 1 tot en met 5, dan de werkafspraken in 8, dan
@@ -121,7 +121,8 @@ bestanden.
 | `society-college-11.js` | Society sessie 11 (end-term 3), McCormick H5 Democratic rule; sectie 0-opzet (v199) |
 | `recap-society.js` | "To remember"-tabbladen voor Society college-2 en college-3 (die van college-1 zit in `society-college-1.js` zelf) |
 | `recap-professional-skills.js` | "To remember" voor PS college-1 en college-2 |
-| `governance-college-9.js` | Governance sessie 9, Allison & Zelikow (1999) Introduction p. 1-12; end-term-opzet (v196) |
+| `governance-college-9.js` | Governance sessie 9, Allison & Zelikow (1999) Introduction p. 1-12; end-term-opzet (v196); slides lecture 1 verwerkt (v204, tab From the lecture) |
+| `governance-college-10.js` | Governance sessie 10, Agenda setting, alleen uit de slides van lecture 2 (v204) |
 | `recap-governance.js` | "To remember" voor Governance college-1 (boek plus college), college-2 en college-3 |
 | `intro-college-1.js` | Intro sessie 1: SSMS & what it's all about, Engelse versie; verving in v98 de Nederlandse slides-les |
 | `intro-college-3.js` | Intro sessie 3: Communication Matters (uit de collegeslides; er was nog geen les) |
@@ -1304,6 +1305,21 @@ Nederlands. Nu: `drm-ct2.js` schrijft `LESSTOF['demystifying-research-methods/co
 is weg (geen dubbele les), lesIds van sessie 6, 9 en 11 leeg; H5 en H13 staan weer onder de groep Boek (niet
 weggegooid, nog Nederlands, nog niet tegen de manual gecheckt). Sessietitels 9-11 Engels. Extra Watch out in de les:
 de 6 meerkeuzevragen kunnen volgens de manual-matrix ook leerdoel 3 (variabelen) toetsen.
+
+**v204: Governance end-term lecture 1 en 2 (Del Grosso) verwerkt.**
+- Sessie 9 (`governance-college-9.js`): eerste keer de afspraak 'slides na de reading'. Nieuwe tab
+  **From the lecture** (id `college`, na de kernstof) met New / Emphasised / Different; in de kernstof
+  Lecture-blokken na Model III (drie vragen per model, één Cuba-vraag per model, kritiek van Allison,
+  CIA/State/Defense, 9/11-voorbeeld, lessons) en een nieuw kopje 4 (outcome en survivorship bias).
+  Recap kopje 4, 4 Lecture-quizvragen (16/16), 4 begrippen. Model II heet op de slides Organizational
+  Process Model (1969/1971), in de reading Organizational Behavior Model. Build: `g9/lecture.py` en
+  `g9/build2.py` (patchen `rest.py`, dat ongewijzigd blijft).
+- Sessie 10 (`governance-college-10.js`, nieuw): Agenda setting, alleen uit de slides (geen leeswerk). 10 kopjes
+  volgens de slides: selectieve aandacht, agenda (Kingdon 2003), beleidscyclus, WK 2018, probleemboom
+  (busongelukken), biases, streams model (Kingdon), barrier model (Bachrach & Baratz), trust (Mayer, Davis &
+  Schoorman 1995). Quiz 16/16. Watch outs: slide zegt 'Charles V' bij Agincourt (was Henry V, Franse koning
+  Charles VI; algemene kennis), HIV pas 1983-84 geïdentificeerd en de 20% / 38.5% zijn volwassenencijfers
+  (algemene kennis, niet gecheckt). Sessie 10 niet meer `leeg`.
 
 ## 9i. Planning tot de mid-terms (afgesproken 23 oktober)
 

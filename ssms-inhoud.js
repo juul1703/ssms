@@ -4912,7 +4912,7 @@ var VAK_VOORBEREIDING = {
     8:  { onderwerp: 'Recap and exam preparation (Gomez Llata & De Sousa) \u00b7 6 nov',
           titel: 'Daarna de midterm en de POP-week', lesIds: [], leeg: true },
     9:  { onderwerp: 'Introduction to decision-making (Del Grosso)', titel: 'Allison & Zelikow lezen, p. 1-12', lesIds: [] },
-    10: { onderwerp: 'Agenda setting (Del Grosso)', titel: 'Geen leeswerk vooraf', lesIds: [], leeg: true },
+    10: { onderwerp: 'Agenda setting (Del Grosso)', titel: 'Geen leeswerk vooraf · les gemaakt van de slides', lesIds: [] },
     11: { onderwerp: 'Policy formulation (Del Grosso)', titel: 'Geen leeswerk vooraf', lesIds: [], leeg: true },
     12: { onderwerp: 'Policy implementation 1 (Del Grosso)', titel: 'Geen leeswerk vooraf', lesIds: [], leeg: true },
     13: { onderwerp: 'Policy implementation 2 (Del Grosso)', titel: 'Geen leeswerk vooraf', lesIds: [], leeg: true },

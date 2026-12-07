@@ -3,7 +3,8 @@
    Allison & Zelikow (1999), Essence of Decision, Introduction, p. 1-12.
    Opzet end-term (v194/v195): kopjes volgens de tekst, graphics in de
    tekst, samengevoegde Recap-tab. Bron is een scan (OCR + pagina's
-   bekeken). Slides van het college nog niet in het Project.
+   bekeken). v204: slides lecture 1 (end term) verwerkt: tab From the lecture,
+   Lecture-blokken in de kernstof, Recap en 4 quizvragen erbij.
    ============================================================ */
 
 LESSTOF['governance-policy/college-9'] = [
@@ -45,13 +46,17 @@ LESSTOF['governance-policy/college-9'] = [
      {
       "doel": "Apply the three models to an everyday or policy case",
       "uitleg": "Use the dinner example as a template: Model I asks about preferences, Model II about the organizations and routines that limited the options, Model III about who decided and how preferences were combined. Do the same for any government decision."
+     },
+     {
+      "doel": "Lecture: explain decisions with the three models and spot two biases",
+      "uitleg": "Each model answers: how decisions are made, what a decision is, what counts as an explanation. Cuba: blockade (I), late discovery (II), blockade instead of bombardment (III). Lessons: intentions, procedures, politics. Outcome bias judges by the result; survivorship bias looks only at what succeeded."
      }
     ]
    },
    {
     "type": "uitleg",
     "titel": "What to prepare for this session",
-    "tekst": "Read **Allison & Zelikow (1999), Introduction, pp. 1-12** (from the reader). This is the first session of the second part of Governance & Policy: policy and decision making, taught by **Dr. Del Grosso** (according to the manual).\n\nThis lesson is built from the text only. The lecture slides are not in the Project yet; send them and they will be added."
+    "tekst": "Read **Allison & Zelikow (1999), Introduction, pp. 1-12** (from the reader). This is the first session of the second part of Governance & Policy: policy and decision making, taught by **Dr. Del Grosso** (according to the manual).\n\n**Slides processed, see From the lecture.** What the lecture adds is also in the core material, marked **Lecture**."
    },
    {
     "type": "slimmer",
@@ -375,6 +380,120 @@ LESSTOF['governance-policy/college-9'] = [
     ]
    },
    {
+    "type": "tekst",
+    "tekst": "**Lecture.** The slides present each model with the same three questions: how are decisions **made**, what **is** a decision, and what counts as an **explanation**? Before the models, the lecture adds Allison's important goal: finding alternatives for the classic (**homo economicus**) rational model, which runs in four steps: set goals, gather alternatives, calculate alternatives, choose the goal-maximising alternative."
+   },
+   {
+    "type": "overzicht",
+    "kop": "Lecture: the three models in three questions",
+    "items": [
+     {
+      "naam": "Model I · Rational Actor",
+      "label": "Lecture",
+      "kleur": 2,
+      "punten": [
+       "Decision-making: actors operate as 'blocks' with clear intentions, preferences and interests.",
+       "Decision: a calculated answer (choice) to a strategic problem which maximises own preferences.",
+       "Explanation: show that the decision is the best way to reach a specific, determined goal."
+      ]
+     },
+     {
+      "naam": "Model II · Organizational Process",
+      "label": "Lecture",
+      "kleur": 4,
+      "punten": [
+       "Decision-making: routines; looking for solutions on the basis of standard operating procedures (SOPs); introvert, quasi-independent organizations which avoid insecurities.",
+       "Decision: the product (output) of organizations operating on a routine basis.",
+       "Explanation: attribute the decision to organizational repertoires and routines."
+      ]
+     },
+     {
+      "naam": "Model III · Governmental Politics",
+      "label": "Lecture",
+      "kleur": 1,
+      "punten": [
+       "Decision-making: negotiation and disputes between hierarchically positioned players with their own perceptions, motivations, sources of power and tactics.",
+       "Decision: often an outcome of negotiations that nobody aspired to or desired.",
+       "Explanation: show the decision results from negotiations and disputes between actors with different perceptions and priorities."
+      ]
+     }
+    ]
+   },
+   {
+    "type": "tekst",
+    "tekst": "**Lecture.** The slides apply each model to a different Cuba question:"
+   },
+   {
+    "type": "tijdlijn",
+    "kop": "Lecture: one Cuba question per model",
+    "items": [
+     {
+      "label": "Model I",
+      "naam": "Why a blockade?",
+      "tekst": "It was the best way to get the Russian rockets out of Cuba and prevent a Third World War: a good middle course between action and inaction; it leaves the 'burden of choice' to Khrushchev; it would eventually lead to an acceptable sea battle for the US in the Caribbean; and it offered a prospect of successful future appeasement. So: the blockade was the USA's only real option."
+     },
+     {
+      "label": "Model II",
+      "naam": "Why were the Russian rockets discovered so late?",
+      "tekst": "Because of time-consuming standard procedures for processing intelligence: making an inventory of all incoming information, assessing its reliability, and protecting the source."
+     },
+     {
+      "label": "Model III",
+      "naam": "Why a last-minute blockade instead of a precision bombardment?",
+      "tekst": "Because 'hardliners' who wanted revenge for the 'Cuba 1' fiasco had the upper hand in EXCOMM for a long time."
+     }
+    ]
+   },
+   {
+    "type": "waarschuwing",
+    "tekst": "**Lecture.** The slide's 'Cuba 1' fiasco is, as far as known, the failed Bay of Pigs invasion of April 1961, and EXCOMM is the Executive Committee of the National Security Council that advised Kennedy during the crisis. Both explanations are general knowledge, not on the slides."
+   },
+   {
+    "type": "tekst",
+    "tekst": "**Lecture: Allison's criticism of the rational actor model.** First, rational explanations are often all too easy: 'An imaginative analyst can construct an account of value-maximizing choice for any action or set of actions performed by a government.' You can sit in your armchair and predict behaviour by asking how *you* would behave. Second, the model underestimates other important factors in decision-making: **organizational routines** (Model II) and **power** (Model III)."
+   },
+   {
+    "type": "overzicht",
+    "kop": "Lecture: Model II in practice",
+    "items": [
+     {
+      "naam": "Three organizations on the slide",
+      "label": "Lecture",
+      "kleur": 4,
+      "tekst": "Around the Executive Office (the President): the **CIA** (primary mission: collect, evaluate and disseminate foreign intelligence), the **Department of State** (advises the President and leads the country in foreign policy issues) and the **Department of Defense** (provides the military forces needed to deter war and protect the security of the United States). Each is a Model II organization with its own routines."
+     },
+     {
+      "naam": "9/11: CIA and DOD fought for the spotlight",
+      "label": "Lecture",
+      "kleur": 1,
+      "tekst": "During the war on terror, the CIA was ready with an SOP (standard operating procedure) within just a few days to deliver to the President. According to the slide, this later hindered Donald Rumsfeld's and Dick Cheney's plans."
+     }
+    ]
+   },
+   {
+    "type": "overzicht",
+    "kop": "Lecture: lessons from Allison",
+    "items": [
+     {
+      "naam": "Governments are not (only) rational actors",
+      "label": "Lecture",
+      "kleur": 2,
+      "punten": [
+       "They do not always know what they want.",
+       "They do not always have an overview of the consequences of their choices.",
+       "They are not always goal-oriented (compare Model II).",
+       "They are not always unitary (compare Models II and III)."
+      ]
+     },
+     {
+      "naam": "In one line",
+      "label": "Lecture",
+      "kleur": 5,
+      "tekst": "Decision-making is a matter of **intentions** (Model I), **procedures** (Model II) and **politics** (Model III)."
+     }
+    ]
+   },
+   {
     "type": "examentip",
     "tekst": "Learn the models with the **same four questions** each time: how does it frame the puzzle, what does it focus on, what is its pattern of inference, and when is the event 'explained'? Then you can compare them in any exam question."
    },
@@ -587,6 +706,37 @@ LESSTOF['governance-policy/college-9'] = [
     "tekst": "Exam questions on Allison often give a case. Apply the models one by one, each with its own question: **Model I** 'what goal made this a reasonable choice?', **Model II** 'which organizations and routines produced this?', **Model III** 'which players bargained, and who won what?' (own advice, built on the text)."
    },
    {
+    "type": "tekst",
+    "titel": "4. Lecture: two key biases when assessing decision-making",
+    "tekst": "**Lecture.** Not in the reading. The slides end with two biases that distort how we judge decisions afterwards (they come back in lecture 2)."
+   },
+   {
+    "type": "overzicht",
+    "kop": "Lecture: two biases",
+    "items": [
+     {
+      "naam": "Outcome bias",
+      "label": "Lecture",
+      "kleur": 3,
+      "tekst": "Judging the quality of a decision or behaviour by its **result**, while ignoring the odds of success and the many mitigating factors that might have contributed to success or failure. (The slide shows surgeons: a good operation can still go wrong.)"
+     },
+     {
+      "naam": "Survivorship bias",
+      "label": "Lecture",
+      "kleur": 0,
+      "tekst": "Selecting the decisions that **outperformed** and drawing conclusions from their attributes, overlooking the whole dataset: decisions with similar characteristics that failed to perform as well are ignored."
+     }
+    ]
+   },
+   {
+    "type": "tekst",
+    "tekst": "The picture next to survivorship bias on the slide is the classic bomber diagram with bullet holes: looking only at planes that **came back**, you would reinforce the places with holes, while the planes hit elsewhere never returned. (The explanation of the picture is general knowledge; the slide only shows it.)"
+   },
+   {
+    "type": "examentip",
+    "tekst": "Link the biases to Model I: judging a decision only by how it turned out (the blockade 'worked') is outcome bias, and studying only the crises that ended well is survivorship bias (own reasoning)."
+   },
+   {
     "type": "begrippen",
     "items": [
      {
@@ -672,6 +822,129 @@ LESSTOF['governance-policy/college-9'] = [
      {
       "begrip": "Five big ideas (list)",
       "definitie": "1. The argument applies far beyond foreign affairs. 2. Because simplifications are necessary, competing simplifications are essential. 3. It also matters for evaluation, prescription and management. 4. It has implications for the foreign policy agenda (nuclear risk, post-Cold War). 5. Translate theory into common sense."
+     },
+     {
+      "begrip": "Organizational Process Model",
+      "definitie": "The lecture's (and Allison's 1969/1971) name for Model II; the 1999 reading calls it the Organizational Behavior Model. Decisions as outputs of organizations working by routine (SOPs)."
+     },
+     {
+      "begrip": "Outcome bias",
+      "definitie": "Judging the quality of a decision or behaviour by its result, while ignoring the odds of success and the mitigating factors that contributed to success or failure (lecture)."
+     },
+     {
+      "begrip": "Survivorship bias",
+      "definitie": "Selecting the decisions (or cases) that outperformed and drawing conclusions from their attributes, overlooking the whole dataset, including similar ones that failed (lecture)."
+     },
+     {
+      "begrip": "Homo economicus",
+      "definitie": "The classic rational actor: sets goals, gathers and calculates alternatives, and chooses the goal-maximising one. Allison looked for alternatives to this model (lecture)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "college",
+  "titel": "From the lecture",
+  "blokken": [
+   {
+    "type": "uitleg",
+    "titel": "What this tab is",
+    "tekst": "What **lecture 1** of the end-term part (Dr. Del Grosso, *Policy and Governance, Module 2*) adds to the reading. Everything new is also in the core material, marked **Lecture**."
+   },
+   {
+    "type": "overzicht",
+    "kop": "New: not in the reading",
+    "items": [
+     {
+      "naam": "Skills for this module",
+      "label": "New",
+      "kleur": 5,
+      "tekst": "Practical tools to use concepts in context; descriptive understanding of case studies; vocabulary to discuss the role of different actors; key concepts in policy-making; critical thinking to approach situations."
+     },
+     {
+      "naam": "Allison's goal",
+      "label": "New",
+      "kleur": 2,
+      "tekst": "Alternatives for the classic homo economicus model: set goals, gather alternatives, calculate alternatives, choose the goal-maximising one. Sources on the slide: Allison 1969 (American Political Science Review) and Allison 1971 (Essence of Decision)."
+     },
+     {
+      "naam": "Three questions per model",
+      "label": "New",
+      "kleur": 4,
+      "tekst": "Decision-making, decision, explanation. Core material, section 2."
+     },
+     {
+      "naam": "One Cuba question per model",
+      "label": "New",
+      "kleur": 1,
+      "tekst": "Why a blockade (I), why the late discovery (II), why a blockade instead of a bombardment (III). Core material, section 2."
+     },
+     {
+      "naam": "Allison's criticism of Model I",
+      "label": "New",
+      "kleur": 2,
+      "tekst": "Rational explanations are all too easy (the armchair), and they underestimate routines and power."
+     },
+     {
+      "naam": "9/11 example",
+      "label": "New",
+      "kleur": 4,
+      "tekst": "CIA and DOD competing; the CIA's ready SOP."
+     },
+     {
+      "naam": "Lessons from Allison",
+      "label": "New",
+      "kleur": 5,
+      "tekst": "Intentions, procedures and politics."
+     },
+     {
+      "naam": "Outcome and survivorship bias",
+      "label": "New",
+      "kleur": 3,
+      "tekst": "Core material, section 4."
+     }
+    ]
+   },
+   {
+    "type": "overzicht",
+    "kop": "Emphasised: also in the reading",
+    "items": [
+     {
+      "naam": "The three models",
+      "label": "Section 2",
+      "kleur": 2,
+      "tekst": "The heart of both the reading and the lecture."
+     },
+     {
+      "naam": "Standard operating procedures",
+      "label": "Section 2",
+      "kleur": 4,
+      "tekst": "Model II's key concept."
+     },
+     {
+      "naam": "Model III as bargaining",
+      "label": "Section 2",
+      "kleur": 1,
+      "tekst": "The decision as an outcome nobody wanted on its own."
+     }
+    ]
+   },
+   {
+    "type": "overzicht",
+    "kop": "Different: which version is safest",
+    "items": [
+     {
+      "naam": "Name of Model II",
+      "label": "Know both",
+      "kleur": 4,
+      "tekst": "Slides: **Organizational Process Model** (the 1969/1971 name). Reading (1999): **Organizational Behavior Model**. Same model. Safest: use the reading's name and add the slide name in brackets."
+     },
+     {
+      "naam": "How 'rational' Model I is",
+      "label": "No conflict",
+      "kleur": 2,
+      "tekst": "The slide calls Model I the classic homo economicus model; the reading calls it the model most analysts use. Both are true; the lecture puts more weight on its limits."
      }
     ]
    }
@@ -879,6 +1152,53 @@ LESSTOF['governance-policy/college-9'] = [
     "tekst": "**The table trick:** a table looks solid with normal eyes and mostly empty under an electron microscope. Same table, different lens, different truth."
    },
    {
+    "type": "tekst",
+    "titel": "4. From the lecture",
+    "tekst": "Same three models, now as three quick questions each, plus two biases."
+   },
+   {
+    "type": "overzicht",
+    "kop": "Lecture: Cuba through each lens",
+    "items": [
+     {
+      "naam": "Model I",
+      "label": "Blockade",
+      "kleur": 2,
+      "tekst": "Best middle course; burden of choice on Khrushchev."
+     },
+     {
+      "naam": "Model II",
+      "label": "Late discovery",
+      "kleur": 4,
+      "tekst": "Slow intelligence routines."
+     },
+     {
+      "naam": "Model III",
+      "label": "Not a bombardment",
+      "kleur": 1,
+      "tekst": "Hardliners in EXCOMM; outcome of the fight."
+     }
+    ]
+   },
+   {
+    "type": "overzicht",
+    "kop": "Lecture: the two biases",
+    "items": [
+     {
+      "naam": "Outcome bias",
+      "label": "Result",
+      "kleur": 3,
+      "tekst": "Good result, so good decision? Not necessarily."
+     },
+     {
+      "naam": "Survivorship bias",
+      "label": "Winners only",
+      "kleur": 0,
+      "tekst": "Only studying what worked hides what failed."
+     }
+    ]
+   },
+   {
     "type": "overzicht",
     "kop": "Names to know",
     "items": [
@@ -897,6 +1217,10 @@ LESSTOF['governance-policy/college-9'] = [
      {
       "naam": "Nunn and Lugar",
       "tekst": "Argued the risk of a nuclear explosion on US soil was higher after the Cold War."
+     },
+     {
+      "naam": "Organizational Process Model",
+      "tekst": "The lecture's name for Model II (the reading: Organizational Behavior Model)."
      }
     ]
    },
@@ -944,7 +1268,8 @@ LESSTOF['governance-policy/college-9'] = [
      "For each model: how does it frame the puzzle, and when is the event explained?",
      "Explain the chess metaphor for all three models.",
      "Explain the dinner example with all three models.",
-     "Name the five big ideas."
+     "Name the five big ideas.",
+     "Explain the outcome bias and the survivorship bias, with one example each."
     ]
    }
   ]
@@ -1003,7 +1328,7 @@ LESSTOF['governance-policy/college-9'] = [
   "blokken": [
    {
     "type": "quiz",
-    "titel": "Twelve questions on Allison & Zelikow",
+    "titel": "Sixteen questions on Allison & Zelikow and lecture 1",
     "vragen": [
      {
       "vraag": "What is the central premise of Allison and Zelikow's study?",
@@ -1136,6 +1461,50 @@ LESSTOF['governance-policy/college-9'] = [
       ],
       "juist": 1,
       "uitleg": "Allison accepts Hempel's logic (prediction is the converse of explanation); Zelikow thinks history cannot provide laws of government behaviour."
+     },
+     {
+      "vraag": "Lecture: according to the slides, why were the Russian rockets discovered late (Model II)?",
+      "opties": [
+       "Kennedy did not want to know",
+       "Hardliners in EXCOMM blocked the news",
+       "Time-consuming standard procedures for processing intelligence",
+       "The Soviets announced them late"
+      ],
+      "juist": 2,
+      "uitleg": "Model II: inventory of all information, checking reliability, protecting the source. Routines take time."
+     },
+     {
+      "vraag": "Lecture: which is Allison's criticism of the rational actor model?",
+      "opties": [
+       "Rational explanations are all too easy and ignore routines and power",
+       "It is too complicated to use",
+       "It only works for small countries",
+       "It ignores the President"
+      ],
+      "juist": 0,
+      "uitleg": "An imaginative analyst can construct a value-maximising account for any action; the model underestimates organizational routines and power."
+     },
+     {
+      "vraag": "Lecture: judging a decision as good only because it turned out well is:",
+      "opties": [
+       "Survivorship bias",
+       "Confirmation bias",
+       "Groupthink",
+       "Outcome bias"
+      ],
+      "juist": 3,
+      "uitleg": "Outcome bias: judging by the result while ignoring the odds and mitigating factors."
+     },
+     {
+      "vraag": "Lecture: what does the slide call Model II?",
+      "opties": [
+       "Bureaucratic Choice Model",
+       "Organizational Process Model",
+       "Rational Organization Model",
+       "Institutional Model"
+      ],
+      "juist": 1,
+      "uitleg": "The lecture uses the 1969/1971 name, Organizational Process Model; the 1999 reading calls it the Organizational Behavior Model."
      }
     ]
    },
@@ -1144,6 +1513,9 @@ LESSTOF['governance-policy/college-9'] = [
     "items": [
      {
       "apa": "Allison, G., & Zelikow, P. (1999). Introduction. In Essence of decision: Explaining the Cuban missile crisis (pp. 1-12). Longman."
+     },
+     {
+      "apa": "Del Grosso, M.-O. (2026). Lecture 1: Introduction: Cuba crisis. 3 models of decision-making [Lecture slides]. Policy and Governance, Module 2, The Hague University of Applied Sciences."
      }
     ]
    }
