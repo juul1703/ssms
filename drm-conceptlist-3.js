@@ -15,6 +15,8 @@
    de tabel met de drie delen, een To remember-tab, negen lijstkaarten,
    drie oefeningen en acht quizvragen (nu veertien), en de leesstof en
    video's uit de manual.
+   v202: CT2-woordenaantal naar ~215 (lecture 3, manual zegt ~250), centrale vraag
+   15-20 woorden, en SQ2 in oefening 7 niet meer double-barrelled.
    v129: op standaard gebracht (In plain words per kopje, tijdnood-blok
    waar dat ontbrak, hover-begrippen, geen em dashes). Inhoud ongewijzigd.
    ============================================================ */
@@ -39,7 +41,7 @@ LESSTOF['demystifying-research-methods/conceptlist-3'] = [
       {
         "type": "uitleg",
         "titel": "What this is",
-        "tekst": "Part 3 of the DRM concept list. Twenty concepts on building the design itself, plus the variable vocabulary.\n\nThis is **quiz 3**, and together with part 2 it carries the **CT2 open questions**, where you write a complete applied research design of about 250 words. It is also the biggest single block of **CT3**, which is 60% evaluating and 20% analysing."
+        "tekst": "Part 3 of the DRM concept list. Twenty concepts on building the design itself, plus the variable vocabulary.\n\nThis is **quiz 3**, and together with part 2 it carries the **CT2 open questions**, where you write a complete applied research design of about 215 words (lecture 3; the manual still says about 250). It is also the biggest single block of **CT3**, which is 60% evaluating and 20% analysing."
       },
       {
         "type": "tabel",
@@ -124,7 +126,7 @@ LESSTOF['demystifying-research-methods/conceptlist-3'] = [
       {
         "type": "tekst",
         "titel": "Part 3 · Planning your investigation",
-        "tekst": "Eighteen concepts on building the design itself, plus the variable vocabulary. This is quiz 3, and together with part 2 it carries the CT2 open questions where you write a complete applied research design of about 250 words."
+        "tekst": "Eighteen concepts on building the design itself, plus the variable vocabulary. This is quiz 3, and together with part 2 it carries the CT2 open questions where you write a complete applied research design of about 215 words (lecture 3; the manual still says about 250)."
       },
       {
         "type": "slimmer",
@@ -753,7 +755,7 @@ LESSTOF['demystifying-research-methods/conceptlist-3'] = [
         "id": "drm-cl-oef-7",
         "niveau": "gevorderd",
         "vraag": "Write a complete applied research design in the CT2 format for this scenario: a housing corporation in Zaandam reports a sharp rise in fire incidents in its high-rise blocks, mostly in flats occupied by elderly residents living alone. It wants to know how to reduce this in the coming year. Include an objective with key actions, one central question, two sub-questions, and two limitations.",
-        "antwoord": "This is a model, not the only right answer. Check yours against the rubric rather than against this wording.\n\n**Objective** (approx. 60 words, 2-3 key actions, each starting with an action verb): \"Within six months this research aims to deliver the housing corporation an evidence-based set of at least four fire-prevention measures for high-rise flats occupied by elderly residents living alone. To do so, it will **identify** the most common causes of the recent incidents from the corporation’s incident records, **analyse** the fire-safety behaviour and needs of the residents concerned, and **compare** measures that have proven effective at comparable Dutch housing corporations.\"\n\n**Central question** (15-30 words, one topic, open-ended): \"How can the housing corporation reduce fire incidents in its Zaandam high-rise blocks among elderly residents living alone within the coming year?\"\n\n**Sub-question 1**: \"What are the most common causes of the fire incidents recorded in the corporation’s Zaandam high-rise blocks over the past three years?\"\n**Sub-question 2**: \"Which fire-prevention measures aimed at elderly residents living alone have proven effective at comparable Dutch housing corporations, and to what extent are they applicable here?\"\n\n**Limitation 1 · data access.** Incident records and resident details are personal data held by the corporation and the fire service, so access may be restricted or heavily anonymised. Impact: causes may only be reconstructable at an aggregate level, which weakens the link between a specific cause and a specific measure.\n\n**Limitation 2 · vulnerable population and sample bias.** Elderly residents living alone are a vulnerable group, so consent and burden must be handled carefully, and the residents willing and able to be interviewed are likely the more mobile and socially connected ones. Impact: the residents at greatest risk are precisely the ones least likely to appear in the sample, which limits generalisability of the behavioural findings.\n\nNotice how each limitation names **what** and then **why it matters for this design**. The justification is worth twice the identification."
+        "antwoord": "This is a model, not the only right answer. Check yours against the rubric rather than against this wording.\n\n**Objective** (approx. 60 words, 2-3 key actions, each starting with an action verb): \"Within six months this research aims to deliver the housing corporation an evidence-based set of at least four fire-prevention measures for high-rise flats occupied by elderly residents living alone. To do so, it will **identify** the most common causes of the recent incidents from the corporation’s incident records, **analyse** the fire-safety behaviour and needs of the residents concerned, and **compare** measures that have proven effective at comparable Dutch housing corporations.\"\n\n**Central question** (15-20 words per lecture 3, one topic, open-ended): \"How can the housing corporation reduce fire incidents in its Zaandam high-rise blocks among elderly residents living alone within the coming year?\"\n\n**Sub-question 1**: \"What are the most common causes of the fire incidents recorded in the corporation’s Zaandam high-rise blocks over the past three years?\"\n**Sub-question 2**: \"Which fire-prevention measures aimed at elderly residents living alone have proven effective at comparable Dutch housing corporations?\"\n\n**Limitation 1 · data access.** Incident records and resident details are personal data held by the corporation and the fire service, so access may be restricted or heavily anonymised. Impact: causes may only be reconstructable at an aggregate level, which weakens the link between a specific cause and a specific measure.\n\n**Limitation 2 · vulnerable population and sample bias.** Elderly residents living alone are a vulnerable group, so consent and burden must be handled carefully, and the residents willing and able to be interviewed are likely the more mobile and socially connected ones. Impact: the residents at greatest risk are precisely the ones least likely to appear in the sample, which limits generalisability of the behavioural findings.\n\nNotice how each limitation names **what** and then **why it matters for this design**. The justification is worth twice the identification."
       },
       {
         "type": "oefening",
@@ -955,7 +957,7 @@ LESSTOF['demystifying-research-methods/conceptlist-3'] = [
           "Name two limitations for any design and justify their impact",
           "Explain why reliability is a prerequisite for validity",
           "Say what makes a sample representative and what happens when it is not",
-          "Write a complete ARD of about 250 words within the CT2 word limits"
+          "Write a complete ARD of about 215 words within the CT2 word limits"
         ]
       },
       {

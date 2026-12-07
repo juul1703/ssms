@@ -1,7 +1,7 @@
 # SSMS-leeromgeving — overdracht
 
 Alles wat een nieuwe chat moet weten om hieraan verder te bouwen.
-Stand: 26 november 2026, service worker **v201**.
+Stand: 7 december 2026, service worker **v203**.
 
 > **Nieuwe chat begint hier.** De repo in deze zip is compleet en draait zoals
 > hij is. Lees eerst **sectie 0 (standaard voor nieuwe lessen)**, dan hoofdstuk 1 tot en met 5, dan de werkafspraken in 8, dan
@@ -145,6 +145,7 @@ bestanden.
 | `drm-college-4.js` | DRM sessie 4 in het programma, lecture 2: Understanding the problem, 6W; nieuw in v111 |
 | `drm-college-5.js` | DRM sessie 5, workshop 2: 6W op de phishing-case (Shop & Go), modelantwoorden, bewijskaart en een vast stappenplan voor elke 6W-vraag; nieuw in v116 |
 | `drm-h3.js` | DRM Verhoeven H3 (aanleiding, 6W, vooronderzoek), les-id `ch3`, hangt aan sessie 3; Engels met To remember en Quick recap; nieuw in v139 (stond Nederlands in `ssms-inhoud.js`, daar weggehaald); v140: Watch out over de 6W gecorrigeerd (de cursus zegt 'which factors or how', vrijwel gelijk aan 'what is the cause') |
+| `drm-ct2.js` | DRM CT2-gids (lecture 3 + aantekeningen + manual), les van sessie 9 (`college-9`); nieuw in v202, sinds v203 aan sessie 9 |
 | `drm-h4.js` | DRM Verhoeven H4 (central question en objective, Van Tulder A14 en A15, Kahneman), les-id `ch4`, staat in de groep Boek; Engels met To remember en Quick recap; nieuw in v140 |
 | `faw-college-1.js` | FAW sessie 1: paragrafen en topic sentences (uit de slides en worksheets) |
 | `faw-college-2.js` | FAW sessie 2: de zes technieken en de academische samenvatting |
@@ -1286,6 +1287,23 @@ afvinkte, stond weer uit zodra je hem opende; (2) een les waar later een tabblad
 Flashcards, nieuwe tabs bij een herbouw) werd uitgevinkt. Nu: alleen automatisch **aan** als alle tabbladen af
 zijn, nooit automatisch uit; uitvinken kan op de vakpagina. In de browser nagespeeld (eerst fout gereproduceerd,
 daarna opgelost). Al verdwenen vinkjes zijn niet automatisch teruggezet.
+
+**v202: DRM CT2-les (`drm-ct2.js`, les-id `ct2`, EXTRA toetsblok `ct2`).** Gebouwd uit de slides van lecture 3
+(Planning your investigation, 23 dia's), Julie's aantekeningen (foto 'DRM CT.2') en de manual (appendix 2, 5, 7 deel 3).
+Tabs: Before you start, Core material: lecture 3 (9 kopjes volgens de slides), Core material: the CT2 answers (opbouw
+50 punten, woordlimieten, rubric per open vraag, limitations, question types, modelantwoord met woordtelling), Recap,
+Applying it (6), Check yourself (16 vragen, 16/16 getest). **Verschil bronnen:** slides ~215 woorden voor het ARD,
+Julie's notities per vraag RQ 15-20, objective 60, SQ 40, limitations 95; manual appendix 5 zegt ~250 (60 / 15-30 /
+30-50 / ~80). Slides aangehouden, manual als Watch out. Ook `drm-conceptlist-3.js`: '250' naar '215', centrale vraag
+15-20 in het modelantwoord, en SQ2 van oefening 7 was double-barrelled (gecorrigeerd).
+
+**v203: CT2-gids is nu de les van DRM sessie 9 (lecture 3).** v202 was nog niet geüpload. Julie opende sessie 9
+en kreeg de oude Nederlandse les Verhoeven H5 (begripsafbakening en modelbouw, ziekteverzuim-voorbeeld) die via
+`lesIds: ['ch5']` aan sessie 6 en 9 hing; sessie 11 had H13 (kwantitatieve data). Niet de CT2-stof en in het
+Nederlands. Nu: `drm-ct2.js` schrijft `LESSTOF['demystifying-research-methods/college-9']`, de losse EXTRA-les `ct2`
+is weg (geen dubbele les), lesIds van sessie 6, 9 en 11 leeg; H5 en H13 staan weer onder de groep Boek (niet
+weggegooid, nog Nederlands, nog niet tegen de manual gecheckt). Sessietitels 9-11 Engels. Extra Watch out in de les:
+de 6 meerkeuzevragen kunnen volgens de manual-matrix ook leerdoel 3 (variabelen) toetsen.
 
 ## 9i. Planning tot de mid-terms (afgesproken 23 oktober)
 
